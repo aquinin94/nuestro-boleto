@@ -1,0 +1,10 @@
+Pon aquí tu canción con este nombre exacto:
+
+    cancion.mp4
+
+(Si la exportas como audio .mp3, nómbrala cancion.mp3 — también funciona.)
+
+Recomendaciones:
+- Tamaño ideal: menos de 10 MB (GitHub acepta hasta 100 MB por archivo, pero en el celular carga más rápido si es ligera).
+- Si grabaste video, la página solo reproduce el audio, así que puedes exportar solo audio para que pese menos.
+- La canción empieza cuando ella toca "Abrir mi boleto" y se repite en bucle.

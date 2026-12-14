@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0E0E0E">
+  <title>Un boleto para ti 🌹</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;600&family=Special+Elite&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== Pantalla de inicio (el toque aquí también arranca la música) ===== -->
+  <section id="intro" class="intro" aria-live="polite">
+    <div class="intro__glow"></div>
+    <p class="intro__kicker">TIENES UN BOLETO</p>
+    <h1 class="intro__title">Bebeshki,<br>esto es para ti</h1>
+    <button id="openBtn" class="btn btn--red" type="button">🎟 Abrir mi boleto</button>
+    <p class="intro__hint">Sube el volumen 🔊</p>
+  </section>
+
+  <!-- ===== Escena del boleto ===== -->
+  <main id="stage" class="stage" hidden>
+    <div id="petals" class="petals" aria-hidden="true"></div>
+
+    <div id="ticket" class="ticket" role="button" tabindex="0" aria-label="Boleto. Toca para voltearlo.">
+      <div class="ticket__inner">
+
+        <!-- FRENTE -->
+        <article class="face face--front">
+          <div class="band">ADMIT ONE · EDICIÓN DE COLECCIÓN</div>
+
+          <div class="front__body">
+            <svg class="rose" viewBox="0 0 100 160" aria-hidden="true">
+              <path d="M50 72C50 100 48 130 50 158" stroke="#EDE6D6" stroke-width="4" fill="none"/>
+              <path d="M50 108C36 98 22 102 15 113C30 120 42 117 50 108Z" fill="#EDE6D6"/>
+              <path d="M50 128C64 118 78 121 85 132C70 139 58 136 50 128Z" fill="#EDE6D6"/>
+              <path d="M50 74C28 74 17 56 21 35C29 44 37 46 44 40C40 28 45 16 50 9C55 16 60 28 56 40C63 46 71 44 79 35C83 56 72 74 50 74Z" fill="#C8102E"/>
+              <path d="M50 58C40 58 36 48 42 42C46 38 54 38 58 42C62 48 58 56 50 56M44 40C46 31 54 31 56 40" stroke="#0E0E0E" stroke-width="2.5" fill="none"/>
+            </svg>
+
+            <h2 class="title">SYSTEM OF<br>A DOWN</h2>
+            <p class="subtitle">LIVE AT THE ROSE BOWL</p>
+            <p class="info">+ GOJIRA · SÁB 12 JUN 2027 · 6:30 PM<br>ROSE BOWL STADIUM · PASADENA, CA</p>
+
+            <div class="seats">
+              <div class="seat"><span>SECCIÓN</span><strong>16-L</strong></div>
+              <div class="seat"><span>FILA</span><strong>22</strong></div>
+              <div class="seat seat--red"><span>ASIENTO</span><strong>5</strong></div>
+            </div>
+          </div>
+
+          <div class="stub">
+            <div>
+              <p class="stub__name">BRENDA ESPINO</p>
+              <p class="stub__plus">con Sergio Aquino · Asiento 6</p>
+            </div>
+            <p class="stub__serial">Nº 0612-0005</p>
+          </div>
+
+        </article>
+
+        <!-- REVERSO -->
+        <article class="face face--back">
+          <p class="back__to">Para: Bebeshki 🌹</p>
+          <div class="back__msg"><span id="typed"></span><span class="caret" aria-hidden="true"></span></div>
+          <div class="back__footer">
+            <p class="countdown" id="countdown"></p>
+            <p class="back__date">12.06.2027 · ROSE BOWL · PASADENA</p>
+          </div>
+        </article>
+
+      </div>
+      <p class="tap-hint">Toca el boleto para voltearlo ↻</p>
+    </div>
+
+    <button id="muteBtn" class="mute" type="button" aria-label="Silenciar música" hidden>🔊</button>
+  </main>
+
+  <!-- ===== TU CANCIÓN =====
+       Pon tu archivo en: assets/audio/cancion.mp4
+       (si lo exportas como .mp3, nómbralo cancion.mp3 y también funciona) -->
+  <audio id="song" loop preload="auto" playsinline>
+    <source src="assets/audio/cancion.mp4" type="audio/mp4">
+    <source src="assets/audio/cancion.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
